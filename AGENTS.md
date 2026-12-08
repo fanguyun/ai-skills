@@ -84,6 +84,7 @@ policy:
 | `cardio-training` | `$cardio-training` | 有氧与心肺训练处方：心率区间估算、Zone 2 打底、周训练量渐进、与力量训练的搭配和恢复信号。 |
 | `daily-habits` | `$daily-habits` | 设计并复盘睡眠作息、久坐打断、进食节律、烟酒减断与体检节奏等日常生活习惯。 |
 | `dca-strategy` | `$dca-strategy` | 长期复利定投系统，结合家庭资产负债和现金流，按月输出美股成长、A 股宽基、黄金和现金缓冲的核心+卫星组合规则。 |
+| `docker-k8s-ops` | `$docker-k8s-ops` | Docker、Docker Compose 与 Kubernetes 安全命令生成与排障助手，只给命令不执行，自带防误操作护栏、固定格式与高频排障套路。 |
 | `gen-i18n` | `$gen-i18n` | 从 Excel 翻译表生成多语言 JSON 文件，适用于整理、修复和自动化 i18n 资源生成流程。 |
 | `git-commit-message` | `$git-commit-message` | 基于当前暂存 diff 生成 Git CZ（Conventional Commits）规范提交内容。 |
 | `h5-compat-audit` | `$h5-compat-audit` | 审查 H5 页面和前端代码在安卓 6+、旧 iPhone、微信内浏览器和现代桌面浏览器中的兼容性风险。 |
