@@ -25,7 +25,8 @@ ai-skills/
 ├── scripts/                  # 仓库管理脚本
 ├── templates/
 │   └── skill-template/       # 新 skill 模板
-├── base-guidelines/          # 以下为 skill 源码目录，共 16 个
+├── base-guidelines/          # 以下为 skill 源码目录，共 17 个
+├── carbon-post-training/
 ├── cardio-training/
 ├── daily-habits/
 ├── dca-strategy/
@@ -72,6 +73,7 @@ ai-skills/
 | Skill | 触发方式 | 用途 | 当前资源 |
 |-------|----------|------|----------|
 | `base-guidelines` | `$base-guidelines` | 中文全局编码基准，约束最小变更、显式假设和验证闭环。 | `SKILL.md`、`agents/openai.yaml`、`base-guidelines.skill` |
+| `carbon-post-training` | `$carbon-post-training` | 碳基后训练：围绕重大决策防呆、卡壳排障与复盘权重更新，输出 HALT 熔断、反方挑战和低阻力执行补丁。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`references/`、`carbon-post-training.skill` |
 | `cardio-training` | `$cardio-training` | 有氧与心肺训练处方：心率区间估算、Zone 2 打底、周训练量渐进、与力量训练的搭配和恢复信号。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`references/`、`cardio-training.skill` |
 | `daily-habits` | `$daily-habits` | 设计并复盘睡眠作息、久坐打断、进食节律、烟酒减断与体检节奏等日常生活习惯。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`references/`、`daily-habits.skill` |
 | `dca-strategy` | `$dca-strategy` | 长期复利定投系统，结合家庭资产负债和现金流，按月输出美股成长、A 股宽基、黄金和现金缓冲的核心+卫星组合规则。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`references/`、`dca-strategy.skill` |
