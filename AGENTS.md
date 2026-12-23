@@ -88,6 +88,7 @@ policy:
 | `docker-k8s-ops` | `$docker-k8s-ops` | Docker、Docker Compose 与 Kubernetes 安全命令生成与排障助手，只给命令不执行，自带防误操作护栏、固定格式与高频排障套路。 |
 | `gen-i18n` | `$gen-i18n` | 从 Excel 翻译表生成多语言 JSON 文件，适用于整理、修复和自动化 i18n 资源生成流程。 |
 | `git-commit-message` | `$git-commit-message` | 基于当前暂存 diff 生成 Git CZ（Conventional Commits）规范提交内容。 |
+| `git-worktree` | `$git-worktree` | 确认源分支、新分支名和目标路径后创建并验证独立工作树。 |
 | `h5-compat-audit` | `$h5-compat-audit` | 审查 H5 页面和前端代码在安卓 6+、旧 iPhone、微信内浏览器和现代桌面浏览器中的兼容性风险。 |
 | `how-to-live-better` | `$how-to-live-better` | 照开源书《高性价比人生指南》查条目回答人生决策，按成本与证据等级排序并注明出自第几节第几条。 |
 | `learning-mentor` | `$learning-mentor` | 个性化学习导师，用于制定学习计划、快速入门陌生领域和规划学习路径。 |

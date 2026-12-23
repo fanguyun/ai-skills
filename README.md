@@ -25,7 +25,7 @@ ai-skills/
 ├── scripts/                  # 仓库管理脚本
 ├── templates/
 │   └── skill-template/       # 新 skill 模板
-├── base-guidelines/          # 以下为 skill 源码目录，共 17 个
+├── base-guidelines/          # 以下为 skill 源码目录
 ├── carbon-post-training/
 ├── cardio-training/
 ├── daily-habits/
@@ -33,6 +33,7 @@ ai-skills/
 ├── docker-k8s-ops/
 ├── gen-i18n/
 ├── git-commit-message/
+├── git-worktree/
 ├── h5-compat-audit/
 ├── how-to-live-better/
 ├── learning-mentor/
@@ -80,6 +81,7 @@ ai-skills/
 | `docker-k8s-ops` | `$docker-k8s-ops` | Docker、Docker Compose 与 Kubernetes 安全命令生成与排障助手，只给命令不执行，自带防误操作护栏、固定格式与高频排障套路。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`references/`、`docker-k8s-ops.skill` |
 | `gen-i18n` | `$gen-i18n` | 从 Excel 翻译表生成多语言 JSON 文件，适用于整理、修复和自动化 i18n 资源生成流程。 | `SKILL.md`、`agents/openai.yaml`、`scripts/gen-i18n.js`、`gen-i18n.skill` |
 | `git-commit-message` | `$git-commit-message` | 基于当前暂存 diff 生成 Git CZ（Conventional Commits）规范提交内容。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`git-commit-message.skill` |
+| `git-worktree` | `$git-worktree` | 确认源分支、新分支名和目标路径后创建并验证独立工作树。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`git-worktree.skill` |
 | `h5-compat-audit` | `$h5-compat-audit` | 审查 H5 页面和前端代码在安卓 6+、旧 iPhone、微信内浏览器和现代桌面浏览器中的兼容性风险。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`references/`、`h5-compat-audit.skill` |
 | `how-to-live-better` | `$how-to-live-better` | 照开源书《高性价比人生指南》查条目回答人生决策（该不该、值不值、出事先做什么、能领哪笔钱），按成本与证据等级 A/B/C 排序并注明出自第几节第几条。 | `SKILL.md`、`README.md`、`agents/openai.yaml`、`references/`、`how-to-live-better.skill` |
 | `learning-mentor` | `$learning-mentor` | 个性化学习导师，用于制定学习计划、快速入门陌生领域和规划学习路径。 | `SKILL.md`、`agents/openai.yaml`、`learning-mentor.skill` |
